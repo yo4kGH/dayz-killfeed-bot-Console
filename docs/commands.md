@@ -37,5 +37,6 @@ Admin commands need the Manage Server permission, or a role the server owner has
 | `/nitrado server` | Server control |
 | `/notifications` | Manage player DM notification settings |
 | `/server` | Multi-server management |
+| `/welcome` | Welcome and goodbye cards for your Discord |
 
 **[Add the bot free](https://dayzfeeds101.com/start.html?utm_source=github&utm_medium=docs&utm_campaign=commands)** · [See what Pro adds](https://dayzfeeds101.com/checkout.html?utm_source=github&utm_medium=docs&utm_campaign=commands)
