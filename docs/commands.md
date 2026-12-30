@@ -1,6 +1,6 @@
 # KILL FEED 101 free commands
 
-Every command on the free plan of KILL FEED 101, the DayZ console killfeed bot for PS5, PS4 and Xbox servers on Nitrado. Pro adds **59 more commands** and the web dashboard for £11.99 a month. This list is rebuilt from the bot itself whenever a command changes, so it always matches what you see in Discord.
+Every command on the free plan of KILL FEED 101, the DayZ console killfeed bot for PS5, PS4 and Xbox servers on Nitrado. Pro adds **58 more commands** and the web dashboard for £11.99 a month. This list is rebuilt from the bot itself whenever a command changes, so it always matches what you see in Discord.
 
 ## For players
 
@@ -35,6 +35,7 @@ Admin commands need the Manage Server permission, or a role the server owner has
 | `/kf-upgrade` | See your current tier and what's available at higher tiers |
 | `/kick` | Ban a player for 5 minutes, then lift it (console DayZ has no real kick) |
 | `/nitrado server` | Server control |
+| `/notifications` | Manage player DM notification settings |
 | `/server` | Multi-server management |
 
 **[Add the bot free](https://dayzfeeds101.com/start.html?utm_source=github&utm_medium=docs&utm_campaign=commands)** · [See what Pro adds](https://dayzfeeds101.com/checkout.html?utm_source=github&utm_medium=docs&utm_campaign=commands)

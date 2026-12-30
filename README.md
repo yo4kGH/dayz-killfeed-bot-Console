@@ -58,7 +58,7 @@ The first kill can take up to 20 minutes to appear, because Nitrado sends consol
 
 ## Commands
 
-The bot has 81 slash commands. 22 work on the free plan and Pro adds the other 59. The [free command list](docs/commands.md) is rebuilt from the bot itself every time a command changes.
+The bot has 81 slash commands. 23 work on the free plan and Pro adds the other 58. The [free command list](docs/commands.md) is rebuilt from the bot itself every time a command changes.
 
 ## Questions
 
